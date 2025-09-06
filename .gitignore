@@ -1,4 +1,12 @@
-.Rproj.user
+# Archivos de R
 .Rhistory
 .RData
 .Ruserdata
+.Rproj.user/
+
+# Tokens/credenciales
+.secrets/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
