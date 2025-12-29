@@ -1,0 +1,13 @@
+name: asamblea2025_Septiembre
+title: asamblea2025_Septiembre
+username: dpolanconeco
+account: dpolanconeco
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15372037
+bundleId: 10873646
+url: https://dpolanconeco.shinyapps.io/asamblea2025_Septiembre/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .secrets/908847c4f720f7e4dd58a94b3487f2ef_dpolancon@gmail.com|01_importa_procesa.R

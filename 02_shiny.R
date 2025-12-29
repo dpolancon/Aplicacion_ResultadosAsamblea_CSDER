@@ -2,6 +2,7 @@
 library(shiny)
 library(quanteda)
 library(quanteda.textplots)
+library(rsconnect)
 
 # load precomputed artifacts (zero Google auth here)
 dfm_all <- readRDS("data/dfm_all.rds")
@@ -114,3 +115,6 @@ server <- function(input, output, session) {
 }
 
 shinyApp(ui, server)
+
+
+
